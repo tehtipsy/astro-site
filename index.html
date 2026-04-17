@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Exploration Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0d17;
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 60px 20px 40px;
+            border-bottom: 3px solid #e94560;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #a0a0b8;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        nav {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        nav h2 {
+            font-size: 1.5em;
+            color: #e94560;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 20px 25px;
+            background-color: #16213e;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            border-left: 4px solid #e94560;
+            font-size: 1.1em;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1a1a2e;
+            transform: translateX(5px);
+        }
+
+        nav ul li a span {
+            display: block;
+            font-size: 0.85em;
+            color: #8888a0;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #555;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Space Exploration Hub</h1>
+        <p>
+            Welcome to the Space Exploration Hub — your gateway to understanding the cosmos.
+            Explore the planets in our solar system, learn about historic and current space missions,
+            and discover the telescopes that reveal the universe's secrets.
+        </p>
+    </header>
+
+    <nav>
+        <h2>Explore Topics</h2>
+        <ul>
+            <li>
+                <a href="planets.html">
+                    Planets of the Solar System
+                    <span>Discover the eight planets orbiting our Sun</span>
+                </a>
+            </li>
+            <li>
+                <a href="missions.html">
+                    Space Missions
+                    <span>From Apollo to Artemis — humanity's journey beyond Earth</span>
+                </a>
+            </li>
+            <li>
+                <a href="telescopes.html">
+                    Telescopes &amp; Observatories
+                    <span>The instruments that let us see the farthest reaches of space</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <footer>
+        &copy; 2026 Space Exploration Hub
+    </footer>
+</body>
+
+</html>
